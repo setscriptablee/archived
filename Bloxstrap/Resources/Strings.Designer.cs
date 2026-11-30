@@ -2011,9 +2011,9 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Thank you for downloading Bloxstrap. 
+        ///   Looks up a localized string similar to Thank you for downloading this Bloxstrap continuation.
         ///
-        ///The only official websites to download Bloxstrap from are {0} and {1}, so please verify that you got it from an official source.
+        ///You can find the source code and releases for this version at {0}. Make sure you&apos;re downloading it from the repository maintained for this project.
         ///
         ///This installation process will be quick and simple, and you will be able to configure any of Bloxstrap&apos;s settings after installation..
         /// </summary>
@@ -2896,7 +2896,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Direct3D [exclusive fullscreen]({0}) using Alt+Enter is enabled by default..
+        ///   Looks up a localized string similar to Direct3D exclusive fullscreen using Alt+Enter is disabled by default..
         /// </summary>
         public static string Menu_FastFlags_Presets_D3DExclusiveFullscreenInfo {
             get {
@@ -3127,7 +3127,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox will fully close when you leave a game instead of going back to the app. [Will break some things!]({0}).
+        ///   Looks up a localized string similar to Roblox will fully close when you leave a game instead of going back to the app..
         /// </summary>
         public static string Menu_Integrations_DesktopApp_Description {
             get {
@@ -3208,7 +3208,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The Roblox game you&apos;re playing will be shown on your Discord profile. [Not working?]({0}).
+        ///   Looks up a localized string similar to The Roblox game you&apos;re playing will be shown on your Discord profile..
         /// </summary>
         public static string Menu_Integrations_ShowGameActivity_Description {
             get {
@@ -3460,7 +3460,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allows you to use Bloxstrap&apos;s range of Roblox icons for your shortcuts. [See how.]({0}).
+        ///   Looks up a localized string similar to Allows you to use Bloxstrap&apos;s range of Roblox icons for your shortcuts..
         /// </summary>
         public static string Menu_Shortcuts_ExtractIcons_Description {
             get {
