@@ -54,3 +54,9 @@ Be cautious of third-party websites claiming to distribute builds from this repo
 Bloxstrap uses [WPF UI](https://github.com/lepoco/wpfui) for its user interface.
 
 The version currently used is the WPF UI fork at [selvoxel/wpfui](https://github.com/selvoxel/wpfui/tree/f710123e72d9dcc8d09fccc4e2a783cc5cf5e652).
+
+## Acknowledgements
+
+Bloxstrap was originally created by [pizzaboxer](https://github.com/pizzaboxer).
+
+This repository preserves and continues the original Bloxstrap codebase under its MIT License.
